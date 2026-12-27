@@ -1,0 +1,12 @@
+{
+  "appId": "com.moloclone.carcontrol",
+  "appName": "MOLO车控",
+  "webDir": "www",
+  "server": {
+    "iosScheme": "capacitor"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#071214"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "MOLO车控 · 智能座舱",
+  "short_name": "MOLO车控",
+  "description": "MOLO车控本地离线交互原型：远程车控、车辆状态、能量管理、场景编排。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "portrait",
+  "background_color": "#071214",
+  "theme_color": "#071214",
+  "categories": [
+    "auto",
+    "utilities"
+  ],
+  "id": "molo-car-control-local",
+  "icons": [
+    {
+      "src": "assets/branding/molo_app_icon_216.png",
+      "sizes": "216x216",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/branding/molo_app_icon_1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

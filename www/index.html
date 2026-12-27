@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>MOLO车控 · 智能座舱</title>
+<meta name="description" content="MOLO车控本地交互复刻版：远程车控、车辆状态、能量管理与智能场景。">
+<meta name="theme-color" content="#071214">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MOLO车控">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/branding/molo_app_icon_216.png">
+<link rel="apple-touch-icon" href="assets/branding/molo_app_icon_216.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<div class="stage">
+  <aside class="side left" aria-hidden="true">
+    <span class="side-kicker">MOLO · SMART COCKPIT</span>
+    <h1>每一程<br>尽在掌控</h1>
+    <p>远程车控、爱车状态、能量管理、场景编排——把整座智能座舱装进一块屏幕。</p>
+    <p class="fine">WEB PROTOTYPE · LOCAL EXPERIENCE<br>界面与交互为原创复刻，车辆数据为本地模拟。</p>
+  </aside>
+
+  <div class="phone" id="phone">
+    <div class="phone-screen">
+      <div class="statusbar"><span id="sb-time">14:08</span><span class="sb-right" id="sb-right"></span></div>
+      <main class="app-scroll" id="app" aria-live="polite"></main>
+      <nav class="tabbar" id="tabbar" aria-label="主导航"></nav>
+      <div class="toasts" id="toasts" aria-live="assertive"></div>
+      <div class="sheet-root" id="sheet-root"></div>
+      <div class="island" aria-hidden="true"><i></i></div>
+      <div class="splash" id="splash">
+        <img src="assets/branding/molo_app_icon_216.png" alt="MOLO车控">
+        <h1>MOLO车控</h1>
+        <p>SMART CONNECTED DRIVE</p>
+        <div class="bar"><i></i></div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="side right" aria-hidden="true">
+    <h3>座舱能力 · FEATURES</h3>
+    <div class="feat"><span class="fi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><b>远程车控</b><span>解锁闭锁、尾门、车窗、寻车与空调预设，一触即达。</span></div></div>
+    <div class="feat"><span class="fi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c.7 4.3-3.5 6.2-3.5 10a3.5 3.5 0 0 0 7 0c0-1.8-.8-3-1.5-4.2-.2 1.3-.9 2-1.5 2.5.2-2.7-.2-5.5-.5-8.3z"/><path d="M5 13a7 7 0 0 0 14 0"/></svg></span><div><b>能量管理</b><span>电量、续航、充电状态与行程能耗，一屏尽览。</span></div></div>
+    <div class="feat"><span class="fi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="4"/></svg></span><div><b>智能场景</b><span>回家、露营、清凉、暖冬，一键联动全车状态。</span></div></div>
+    <div class="feat"><span class="fi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-5.3 7-12a7 7 0 1 0-14 0c0 6.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.4"/></svg></span><div><b>爱车状态</b><span>五门两盖、胎压胎温、油液与保养计划，心中有数。</span></div></div>
+    <p class="fine">离线可用 · 数据本地保存 · 无真实车辆连接<br>原始品牌素材版权归其权利人，本项目仅供学习与本地原型演示。</p>
+  </aside>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
