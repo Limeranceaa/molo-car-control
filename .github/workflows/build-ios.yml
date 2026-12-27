@@ -35,8 +35,17 @@ jobs:
         run: |
           set -o pipefail
           set +e
-          xcodebuild \
-            -workspace ios/App/App.xcworkspace \
+          if [ -d ios/App/App.xcworkspace ]; then
+            BUILD_TARGET="-workspace ios/App/App.xcworkspace"
+          elif [ -d ios/App/App.xcodeproj ]; then
+            BUILD_TARGET="-project ios/App/App.xcodeproj"
+          else
+            echo "::error title=iOS project missing::No App.xcworkspace or App.xcodeproj found under ios/App"
+            find ios -maxdepth 4 -print
+            exit 1
+          fi
+          echo "Using xcodebuild target: $BUILD_TARGET"
+          xcodebuild $BUILD_TARGET \
             -scheme App \
             -configuration Release \
             -sdk iphoneos \
@@ -46,7 +55,7 @@ jobs:
             CODE_SIGNING_ALLOWED=NO 2>&1 | tee xcodebuild.log
           status=${PIPESTATUS[0]}
           if [ "$status" -ne 0 ]; then
-            grep -n -E "error:|fatal error|fatal:|The following build commands failed|unknown argument|requires a development team|No profiles for" xcodebuild.log | tail -n 40 | while IFS= read -r line; do
+            grep -n -E "error:|fatal error|fatal:|The following build commands failed|unknown argument|requires a development team|No profiles for|does not contain a scheme" xcodebuild.log | tail -n 40 | while IFS= read -r line; do
               echo "::error title=Xcode build failure::$line"
             done
             exit "$status"
